@@ -1,0 +1,4 @@
+references/
+private/
+*.zip
+.DS_Store
