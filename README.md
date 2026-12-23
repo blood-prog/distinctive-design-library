@@ -47,6 +47,38 @@ Posts generated with the skill during early testing.
 </tr>
 </table>
 
+### A/B test: with and without the skill
+
+Three fictional briefs, each with the same copy on both sides.
+
+<img src="assets/tests/ab/comparison.jpg" alt="Comparison of three designs made without and with the skill" width="100%">
+
+| Brief | Style | What the skill version adds |
+|---|---|---|
+| Polar Line, night train | Aurora gradient | The aurora becomes the railway: fluid grainy color, ribbed window glass, a tiny lit train |
+| Keep the Bug, the 1947 moth | Glitch art | A rim-lit moth with scanlines and split color, and a taped logbook note |
+| Design course, four floors | Isometric | Four floating floors joined by stairs, one stage each, with the headline split across the page |
+
+<details>
+<summary><b>See each pair at full size</b></summary>
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/tests/ab/a-aurora.jpg" alt="Polar Line night train ad without the skill"><br><sub>A: without the skill</sub></td>
+<td width="50%" align="center"><img src="assets/tests/ab/b-aurora.jpg" alt="Polar Line night train ad with the skill"><br><sub>B: with the skill</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/tests/ab/a-glitch.jpg" alt="Keep the Bug poster without the skill"><br><sub>A: without the skill</sub></td>
+<td width="50%" align="center"><img src="assets/tests/ab/b-glitch.jpg" alt="Keep the Bug poster with the skill"><br><sub>B: with the skill</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/tests/ab/a-isometric.jpg" alt="Four-floor design course post without the skill"><br><sub>A: without the skill</sub></td>
+<td width="50%" align="center"><img src="assets/tests/ab/b-isometric.jpg" alt="Four-floor design course post with the skill"><br><sub>B: with the skill</sub></td>
+</tr>
+</table>
+</details>
+
+**How this was tested.** Claude Sonnet 5.6 made both sides in one session. The Polar Line and design course A versions were rendered before the model opened this skill, though it had read a general front-end design guide. The Keep the Bug A version was made afterwards, when that brief changed. B followed the skill with style references; Polar Line and Keep the Bug were then redesigned with the author’s feedback and extra references, while A got no revisions. This is an illustration, not a blind or repeated test.
+
 ## How it works
 
 | Step | What happens |
@@ -91,7 +123,7 @@ docs/                    platform sizes and the example record
 
 ## Status
 
-Early. The style notes in [`library/`](library) are still blank, and original Arabic, French and English examples are still to come. The tests above are in English.
+Early. The style notes in [`library/`](library) are still blank, and original Arabic, French and English examples are still to come. All tests above are in English.
 
 ## Contributing
 
